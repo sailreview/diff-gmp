@@ -1,0 +1,6 @@
+-r requirements.txt
+threadpoolctl==3.5.0
+torchdata==0.7.1
+torch-geometric==2.6.0
+dgl==2.3.0
+psutil==6.0.0

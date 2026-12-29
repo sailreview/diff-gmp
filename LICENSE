@@ -1,0 +1,22 @@
+diff-gmp verification licence
+
+This licence covers the original code, documentation and data supplied in
+this repository (the materials). Third-party dependencies remain subject
+to their own licences.
+
+The rights holders grant anyone a non-exclusive, worldwide, royalty-free
+licence to download, copy, run and privately modify the materials solely
+to evaluate the methods and verify the calculations in the accompanying
+paper. You may publish your findings. Retain this notice in your copies.
+
+Redistribution, incorporation into other projects, use for independent
+research or training models for other purposes, and commercial exploitation
+require separate written permission from the relevant rights holders.
+Requests may be directed to the corresponding author of the paper.
+
+These terms do not limit rights under applicable law or permissions granted
+under the hosting platform's terms of service. All other rights are reserved.
+
+The materials are provided as is, without warranty of any kind. To the
+extent permitted by law, the rights holders disclaim liability for damages
+arising from their use.
